@@ -6,7 +6,7 @@
 版本：v1.0（2026-11）
 适用：Windows 10 / 11 + Android 5.0 以上
 
-> **只想用、不想看代码**：去 [Releases](../../releases) 下 `PhoneNetShare_v1.0.zip`，解压双击 `启动共享.cmd` 就行。
+> **只想用、不想看代码**：去 [Releases](https://github.com/Sayoruaaa/PhoneNetShare/releases) 下 `PhoneNetShare_v1.0.zip`，解压双击 `启动共享.cmd` 就行。
 > **连不上**：先双击 `诊断.cmd` 自检，再看下文「已知问题」一节。
 
 ---
